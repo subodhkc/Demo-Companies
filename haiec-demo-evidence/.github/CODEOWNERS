@@ -1,0 +1,8 @@
+# Code Owners for haiec-demo-evidence
+# This file triggers the repo.codeowners.present signal
+
+# Default owner for all files
+* @haiec/engineering
+
+# Documentation
+/docs/ @haiec/documentation

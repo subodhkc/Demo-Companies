@@ -1,0 +1,32 @@
+{
+  "type": "hipaa",
+  "score": 82,
+  "level": "good",
+  "completedAt": "2025-12-08T11:15:00Z",
+  "responses": {
+    "handlesHealthData": "yes",
+    "coveredEntity": "business_associate",
+    "dataTypes": ["phi", "medical_records"],
+    "accessControls": "yes",
+    "auditControls": "yes",
+    "integrityControls": "yes",
+    "transmissionSecurity": "yes",
+    "authenticationMechanisms": "yes",
+    "encryptionAtRest": "yes",
+    "encryptionInTransit": "yes",
+    "backupProcedures": "yes",
+    "disasterRecovery": "yes",
+    "emergencyAccess": "yes",
+    "workstationSecurity": "yes",
+    "deviceControls": "yes",
+    "securityTraining": "yes",
+    "incidentResponse": "yes",
+    "breachNotification": "yes",
+    "businessAssociateAgreements": "yes",
+    "riskAssessment": "yes",
+    "securityPolicies": "yes",
+    "privacyOfficer": "yes",
+    "dataRetention": "yes",
+    "logManagement": "yes"
+  }
+}

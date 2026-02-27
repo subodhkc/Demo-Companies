@@ -1,0 +1,9 @@
+# Dependabot configuration
+# This file triggers the repo.dependabot.enabled signal
+
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"

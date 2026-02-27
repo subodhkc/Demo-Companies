@@ -1,0 +1,31 @@
+{
+  "type": "iso42001",
+  "score": 84,
+  "level": "good",
+  "completedAt": "2025-12-14T16:30:00Z",
+  "responses": {
+    "aiSystemsInUse": "yes",
+    "aiGovernanceFramework": "yes",
+    "aiRiskManagement": "yes",
+    "dataManagement": "yes",
+    "aiEthicsPolicy": "yes",
+    "biasMonitoring": "yes",
+    "transparencyMeasures": "yes",
+    "humanOversight": "yes",
+    "aiDocumentation": "yes",
+    "modelValidation": "yes",
+    "dataQuality": "yes",
+    "privacyProtection": "yes",
+    "securityControls": "yes",
+    "incidentResponse": "yes",
+    "continuousMonitoring": "yes",
+    "stakeholderEngagement": "yes",
+    "aiTraining": "yes",
+    "thirdPartyAI": "yes",
+    "complianceTracking": "yes",
+    "auditTrails": "yes",
+    "performanceMetrics": "yes",
+    "lifecycleManagement": "yes",
+    "decommissioningProcedures": "yes"
+  }
+}

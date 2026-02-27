@@ -1,0 +1,30 @@
+{
+  "type": "gdpr",
+  "score": 85,
+  "level": "excellent",
+  "completedAt": "2025-12-15T10:30:00Z",
+  "responses": {
+    "dataProcessing": "yes",
+    "euResidents": "yes",
+    "dataTypes": ["personal_identifiable", "contact_info", "usage_data"],
+    "legalBasis": "consent",
+    "dataMinimization": "yes",
+    "consentMechanism": "yes",
+    "rightToAccess": "yes",
+    "rightToErasure": "yes",
+    "rightToPortability": "yes",
+    "dataBreachProcedure": "yes",
+    "dpo": "yes",
+    "privacyPolicy": "yes",
+    "cookieConsent": "yes",
+    "thirdPartyProcessors": "yes",
+    "dataTransfers": "yes",
+    "adequacyDecision": "yes",
+    "encryption": "yes",
+    "accessControls": "yes",
+    "regularAudits": "yes",
+    "staffTraining": "yes",
+    "dataRetention": "yes",
+    "automatedDecisions": "no"
+  }
+}

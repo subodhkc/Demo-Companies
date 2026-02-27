@@ -1,0 +1,24 @@
+# Python Dependencies
+# VULNERABILITY: Outdated packages with known CVEs
+
+Flask==2.0.1
+# CVE-2023-30861: Flask has a security vulnerability in cookie handling
+# Recommendation: Update to Flask 3.0.0 or later
+
+openai==0.27.0
+# Outdated version, missing security patches
+# Recommendation: Update to openai 1.0.0 or later
+
+requests==2.25.1
+# CVE-2023-32681: Requests has a proxy authentication vulnerability
+# Recommendation: Update to requests 2.31.0 or later
+
+# VULNERABILITY: No version pinning for critical dependencies
+numpy
+pandas
+# Recommendation: Always pin versions for reproducibility and security
+
+# VULNERABILITY: Unnecessary dependencies (LOW)
+# Including unused packages increases attack surface
+beautifulsoup4==4.9.3
+selenium==3.141.0

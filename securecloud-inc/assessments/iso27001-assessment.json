@@ -1,0 +1,33 @@
+{
+  "type": "iso27001",
+  "score": 86,
+  "level": "excellent",
+  "completedAt": "2025-12-12T09:45:00Z",
+  "responses": {
+    "organizationType": "technology",
+    "assessmentMode": "audit_prep",
+    "informationSecurityPolicy": "yes",
+    "riskAssessment": "yes",
+    "assetManagement": "yes",
+    "accessControl": "yes",
+    "cryptography": "yes",
+    "physicalSecurity": "yes",
+    "operationsSecurity": "yes",
+    "communicationsSecurity": "yes",
+    "systemAcquisition": "yes",
+    "supplierRelationships": "yes",
+    "incidentManagement": "yes",
+    "businessContinuity": "yes",
+    "compliance": "yes",
+    "securityTraining": "yes",
+    "humanResources": "yes",
+    "changeManagement": "yes",
+    "vulnerabilityManagement": "yes",
+    "networkSecurity": "yes",
+    "applicationSecurity": "yes",
+    "dataBackup": "yes",
+    "logManagement": "yes",
+    "securityMonitoring": "yes",
+    "documentationControl": "yes"
+  }
+}

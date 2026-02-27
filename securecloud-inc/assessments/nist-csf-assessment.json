@@ -1,0 +1,29 @@
+{
+  "type": "nist_csf",
+  "score": 87,
+  "level": "excellent",
+  "completedAt": "2025-12-11T13:00:00Z",
+  "responses": {
+    "organizationSize": "medium",
+    "industry": "technology",
+    "assetInventory": "yes",
+    "dataClassification": "yes",
+    "governanceStructure": "yes",
+    "riskAssessment": "yes",
+    "accessControl": "yes",
+    "awarenessTraining": "yes",
+    "dataProtection": "yes",
+    "protectiveProcesses": "yes",
+    "securityMonitoring": "yes",
+    "anomalyDetection": "yes",
+    "incidentResponse": "yes",
+    "responseComms": "yes",
+    "recoveryPlanning": "yes",
+    "improvements": "yes",
+    "supplyChainRisk": "yes",
+    "vulnerabilityManagement": "yes",
+    "networkSecurity": "yes",
+    "identityManagement": "yes",
+    "physicalSecurity": "yes"
+  }
+}
