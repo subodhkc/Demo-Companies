@@ -9,7 +9,7 @@ openai==0.27.0
 # Outdated version, missing security patches
 # Recommendation: Update to openai 1.0.0 or later
 
-requests==2.25.1
+requests==2.33.0
 # CVE-2023-32681: Requests has a proxy authentication vulnerability
 # Recommendation: Update to requests 2.31.0 or later
 
